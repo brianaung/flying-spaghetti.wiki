@@ -1,9 +1,9 @@
-_Our approach to Javascript
+_Our approach to Javascript_
 
 ## Table of Content
 
-[Variables](#variables)
-[Reference](#reference)
+1. [Variables](#variables)
+2. [Reference](#reference)
 
 ## Variables
 - always use `const` or `let` to declare a variable.
