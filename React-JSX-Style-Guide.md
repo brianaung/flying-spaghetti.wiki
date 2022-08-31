@@ -17,6 +17,7 @@ _Our approach to React and JSX_
 ## Basic Rules
 - only include one React component per file.
 - always use JSX syntax.
+
 **[⬆ back to top](#table-of-contents)**
 
 ## Naming
@@ -53,20 +54,24 @@ const reservationItem = <ReservationCard />;
 // good
 <MyComponent variant="fancy" />
 ```
+
 **[⬆ back to top](#table-of-contents)**
 
 ## Props
 - always use camelCase for prop names, or PascalCase if the prop value is a React component.
+
 **[⬆ back to top](#table-of-contents)**
 
 ## Quotes
 - Always use double quotes (") for JSX attributes, but single quotes (') for all other JS.
+
 **[⬆ back to top](#table-of-contents)**
 
 ## Spacing
 - always include a single space in a self-closing tag.
 - do not pad JSX curly braces with spaces. 
 - E.g. `<Foo bar={baz} />`
+
 **[⬆ back to top](#table-of-contents)**
 
 ## Components
@@ -94,15 +99,18 @@ function Welcome(props) {
     return <h1>Hello, {props.name}, good {timeOfDay}</h1>;
 }
 ```
+
 **[⬆ back to top](#table-of-contents)**
 
 ## Tags
 - always self-close tag with no children.
+
 **[⬆ back to top](#table-of-contents)**
 
 ## Formatting
 - run prettier with eslint rule.
 - [eslint-plugin-prettier](https://github.com/prettier/eslint-plugin-prettier)
+
 **[⬆ back to top](#table-of-contents)**
 
 ## Methods
@@ -121,8 +129,10 @@ function ItemList(props) {
   );
 }
 ```
+
 **[⬆ back to top](#table-of-contents)**
 
 ## Reference
 - [Airbnb React/JSX style guide](https://github.com/airbnb/javascript/tree/master/react)
+
 **[⬆ back to top](#table-of-contents)**
