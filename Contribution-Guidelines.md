@@ -18,15 +18,15 @@ _Our approach to React and JSX_
 10. [Methods](#methods)
 
 ### Basic Rules
-* only include one React component per file.
-* always use JSX syntax. 
+- only include one React component per file.
+- always use JSX syntax. 
 
 ### Naming
-* **Extensions:** Use `.jsx` extension for React components. eslint: [react/jsx-filename-extension](https://github.com/yannickcr/eslint-plugin-react/blob/master/docs/rules/jsx-filename-extension.md)
+- **Extensions:** Use `.jsx` extension for React components.
 
-* **Filename:** Use PascalCase for filenames. E.g., `ReservationCard.jsx`.
+- **Filename:** Use PascalCase for filenames. E.g., `ReservationCard.jsx`.
 
-* **Reference Naming:** Use PascalCase for React components and camelCase for their instances.
+- **Reference Naming:** Use PascalCase for React components and camelCase for their instances.
 
 ```jsx
 // bad
@@ -42,20 +42,9 @@ const ReservationItem = <ReservationCard />;
 const reservationItem = <ReservationCard />;
 ```
 
-* **Component Naming:** Use the filename as the component name. For example, `ReservationCard.jsx` should have a reference name of `ReservationCard`. However, for root components of a directory, use `index.jsx` as the filename and use the directory name as the component name:
+- **Component Naming:** Use the filename as the component name. For example, `ReservationCard.jsx` should have a reference name of `ReservationCard`.
 
-```jsx
-// bad
-import Footer from './Footer/Footer';
-
-// bad
-import Footer from './Footer/index';
-
-// good
-import Footer from './Footer';
-```
-
-* **Props Naming:** Avoid using DOM component prop names for different purposes.
+- **Props Naming:** Avoid using DOM component prop names for different purposes.
 ```jsx
 // bad
 <MyComponent style="fancy" />
@@ -67,18 +56,63 @@ import Footer from './Footer';
 <MyComponent variant="fancy" />
 ```
 
-### Components
-
-### Alignment
+### Props
+- always use camelCase for prop names, or PascalCase if the prop value is a React component.
 
 ### Quotes
+- Always use double quotes (") for JSX attributes, but single quotes (') for all other JS.
 
 ### Spacing
+- always include a single space in a self-closing tag.
+- do not pad JSX curly braces with spaces. 
+- E.g. `<Foo bar={baz} />`
 
-### Props
+### Components
+- use functional components over class components.
+'''
+// bad
+class Hello extends React.Component {
 
-### Parenthesis
+    constructor(props) {
+    super(props);
+    this.state = {
+      name: props.name
+    };
+  }
+
+  render() {
+    return <h1>Hello, {this.state.name}</h1>;
+  }
+}
+
+// good
+function Welcome(props) {
+    const [timeOfDay, setTimeOfDay] = useState('morning');
+
+    return <h1>Hello, {props.name}, good {timeOfDay}</h1>;
+}
+```
 
 ### Tags
+- always self-close tag with no children.
+
+### Formatting
+- run prettier with eslint rule.
+- [eslint-plugin-prettier](https://github.com/prettier/eslint-plugin-prettier)
 
 ### Methods
+- use arrow functions to close over local variables.
+```jsx
+function ItemList(props) {
+  return (
+    <ul>
+      {props.items.map((item, index) => (
+        <Item
+          key={item.key}
+          onClick={(event) => { doSomethingWith(event, item.name, index); }}
+        />
+      ))}
+    </ul>
+  );
+}
+```
