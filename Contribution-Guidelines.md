@@ -69,7 +69,7 @@ const reservationItem = <ReservationCard />;
 
 ### Components
 - use functional components over class components.
-'''
+'''jsx
 // bad
 class Hello extends React.Component {
 
