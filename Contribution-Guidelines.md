@@ -1,10 +1,8 @@
-# FlyingSpaghetti Style Guides
-
-## React/JSX Style Guide
+# React/JSX Style Guide
 
 _Our approach to React and JSX_
 
-### Table of Content
+## Table of Content
 
 1. [Basic Rules](#basic-rules)
 2. [Naming](#naming)
@@ -17,11 +15,11 @@ _Our approach to React and JSX_
 9. [Tags](#tags)
 10. [Methods](#methods)
 
-### Basic Rules
+## Basic Rules
 - only include one React component per file.
 - always use JSX syntax. 
 
-### Naming
+## Naming
 - **Extensions:** Use `.jsx` extension for React components.
 
 - **Filename:** Use PascalCase for filenames. E.g., `ReservationCard.jsx`.
@@ -56,10 +54,10 @@ const reservationItem = <ReservationCard />;
 <MyComponent variant="fancy" />
 ```
 
-### Props
+## Props
 - always use camelCase for prop names, or PascalCase if the prop value is a React component.
 
-### Quotes
+## Quotes
 - Always use double quotes (") for JSX attributes, but single quotes (') for all other JS.
 
 ### Spacing
@@ -67,7 +65,7 @@ const reservationItem = <ReservationCard />;
 - do not pad JSX curly braces with spaces. 
 - E.g. `<Foo bar={baz} />`
 
-### Components
+## Components
 - use functional components over class components.
 ```jsx
 // bad
@@ -93,14 +91,14 @@ function Welcome(props) {
 }
 ```
 
-### Tags
+## Tags
 - always self-close tag with no children.
 
-### Formatting
+## Formatting
 - run prettier with eslint rule.
 - [eslint-plugin-prettier](https://github.com/prettier/eslint-plugin-prettier)
 
-### Methods
+## Methods
 - use arrow functions to close over local variables.
 ```jsx
 function ItemList(props) {
