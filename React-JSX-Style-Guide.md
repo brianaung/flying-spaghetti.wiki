@@ -1,5 +1,3 @@
-# React/JSX Style Guide
-
 _Our approach to React and JSX_
 
 ## Table of Content
