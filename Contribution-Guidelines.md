@@ -60,7 +60,7 @@ const reservationItem = <ReservationCard />;
 ## Quotes
 - Always use double quotes (") for JSX attributes, but single quotes (') for all other JS.
 
-### Spacing
+## Spacing
 - always include a single space in a self-closing tag.
 - do not pad JSX curly braces with spaces. 
 - E.g. `<Foo bar={baz} />`
