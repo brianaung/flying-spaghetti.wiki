@@ -14,6 +14,7 @@ _Our approach to React and JSX_
 8. [Parenthesis](#parenthesis)
 9. [Tags](#tags)
 10. [Methods](#methods)
+11. [Reference](#reference)
 
 ## Basic Rules
 - only include one React component per file.
@@ -114,3 +115,6 @@ function ItemList(props) {
   );
 }
 ```
+
+## Reference
+- [Airbnb React/JSX style guide](https://github.com/airbnb/javascript/tree/master/react)
