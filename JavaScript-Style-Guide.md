@@ -1,4 +1,3 @@
-# JavaScript Style Guide
 _Our approach to Javascript
 
 ## Table of Content
