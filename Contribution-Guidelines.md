@@ -2,7 +2,7 @@
 ```
 root-directory
 ├── backend // all your server related stuff goes here
-|   ├── **app.js**
+|   ├── app.js
 │   ├── models
 |   ├── controllers
 │   ├── routes
