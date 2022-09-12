@@ -59,7 +59,7 @@ const short = () => {
 **[⬆ back to top](#table-of-contents)**
 
 ## Formatting
-- use [Prettier](https://github.com/prettier/eslint-plugin-prettier) following es
+- use [Prettier](https://github.com/prettier/eslint-plugin-prettier) following eslint guideline to format code.
 
 **[⬆ back to top](#table-of-contents)**
 
