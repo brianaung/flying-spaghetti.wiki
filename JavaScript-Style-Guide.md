@@ -22,7 +22,7 @@ _Our approach to Javascript_
 **[⬆ back to top](#table-of-contents)**
 
 ## Functions
-- Use named function expressions instead of function declarations.
+- Use arrow function expressions instead of function declarations.
 ```javascript
 // bad
 function foo() {
@@ -41,7 +41,7 @@ const short = () => {
 };
 ```
 
-- however, when you must use an anonymous function (as when passing an inline callback), use arrow function notation.
+- also, when you must use an anonymous function (as when passing an inline callback), use arrow function notation.
 ```javascript
 // bad
 [1, 2, 3].map(function (x) {
