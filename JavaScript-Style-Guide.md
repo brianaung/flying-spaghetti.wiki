@@ -5,8 +5,9 @@ _Our approach to Javascript_
 1. [Naming](#naming)
 2. [Variables](#variables)
 3. [Functions](#functions)
-4. [Formatting](#formatting)
-5. [Reference](#reference)
+4. [Modules](#modules)
+5. [Formatting](#formatting)
+6. [Reference](#reference)
 
 ## Naming
 - avoid single letter names.
