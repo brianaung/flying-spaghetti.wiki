@@ -90,11 +90,17 @@ import foo from './foo.js';
 ## Formatting
 - use [Prettier](https://github.com/prettier/eslint-plugin-prettier) following eslint guideline to format code.
 to detect errors
-```npm run lint```
+```
+npm run lint
+```
 to fix fixable errors
-```npm run lint:fix```
+```
+npm run lint:fix
+```
 to format code
-```npm run prettier```
+```
+npm run prettier
+```
 
 **[⬆ back to top](#table-of-contents)**
 
