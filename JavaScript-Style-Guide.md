@@ -89,15 +89,16 @@ import foo from './foo.js';
 
 ## Formatting
 - use [Prettier](https://github.com/prettier/eslint-plugin-prettier) following eslint guideline to format code.
-to detect errors
+
+#### to detect errors
 ```
 npm run lint
 ```
-to fix fixable errors
+#### to fix fixable errors
 ```
 npm run lint:fix
 ```
-to format code
+#### to format code
 ```
 npm run prettier
 ```
