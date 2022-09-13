@@ -4,14 +4,29 @@ _Our approach to Javascript_
 
 1. [Naming](#naming)
 2. [Variables](#variables)
-3. [Formatting](#formatting)
-3. [Reference](#reference)
+3. [Functions](#functions)
+4. [Formatting](#formatting)
+5. [Reference](#reference)
 
 ## Naming
 - avoid single letter names.
 - use camelCase when naming objects, functions, and instances.
 - use PascalCase only when naming classes.
 - a base filename should exactly match the name of its default export.
+```javascript
+export default const foo = () => {
+    ...
+}
+
+import foo from './bar/foo.js'
+
+// for classes use PascalCase
+export default Foo() {
+    ...
+}
+
+import Foo from './bar/Foo.js'
+```
 
 **[⬆ back to top](#table-of-contents)**
 
@@ -35,8 +50,7 @@ const foo = function () {
 };
 
 // good
-// lexical name distinguished from the variable-referenced invocation(s)
-const short = () => {
+const foo = () => {
   // ...
 };
 ```
@@ -58,8 +72,25 @@ const short = () => {
 
 **[⬆ back to top](#table-of-contents)**
 
+## Modules
+- use ES6 instead CommonJS modules.
+```javascript
+// bad
+modules.export = foo;
+const foo = require('./foo');
+
+// good
+export default { foo }
+import foo from './foo.js';
+```
+
+**[⬆ back to top](#table-of-contents)**
+
 ## Formatting
 - use [Prettier](https://github.com/prettier/eslint-plugin-prettier) following eslint guideline to format code.
+- `npm run lint` to detect errors
+- `npm run lint:fix` to fix fixable errors
+- `npm run prettier` to format code
 
 **[⬆ back to top](#table-of-contents)**
 
